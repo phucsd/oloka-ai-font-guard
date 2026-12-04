@@ -3,7 +3,7 @@
 [![Release](https://img.shields.io/github/v/release/phucsd/oloka-ai-font-guard?color=ff9a00&label=Download%20Setup)](https://github.com/phucsd/oloka-ai-font-guard/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D4)](https://github.com/phucsd/oloka-ai-font-guard/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
-[![Guide on Oloka.net](https://img.shields.io/badge/Visual%20Guide-oloka.net-f59e0b)](https://oloka.net/news/khac-phuc-loi-adobe-illustrator-bi-do-treo-font-windows-11-oloka-font-guard)
+[![Guide on Oloka.net](https://img.shields.io/badge/Visual%20Guide-oloka.net-f59e0b)](https://oloka.net/news/khac-phuc-loi-adobe-illustrator-bi-do-treo-font-windows-11)
 
 > **Fix Adobe Illustrator (`2026` / `2027` / `v30.8+` / `v31.x` / `Beta`) UI Freezes, 100% Single-Core CPU Spikes, and `CoolType.dll` `HKCU\Fonts` Registry Handle Leaks on Windows — WITHOUT deleting a single font and WITHOUT turning off Auto-Recovery!**
 
